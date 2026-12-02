@@ -30,7 +30,7 @@
 | 原始目录 | `Python/07FaceRecognitionWeb` |
 | 早期聚合仓库 | [`Python-Demo`](https://github.com/YuZhangWang/Python-Demo) |
 | 独立仓库 | [`PythonFaceRecognitionWeb`](https://github.com/YuZhangWang/PythonFaceRecognitionWeb) |
-| 配套博客 | [Flask 人脸识别 Web 应用](https://yuzhang.wang/project-python-face-recognition-web/) |
+| 配套博客 | [Flask 人脸识别 Web 应用](https://yuzhang.wang/296-python-face-recognition-web/) |
 
 ## 目录结构
 
@@ -162,7 +162,7 @@ if __name__ == "__main__":
 
 ## 相关文章
 
-- 博客文章：[Flask 人脸识别 Web 应用](https://yuzhang.wang/project-python-face-recognition-web/)
+- 博客文章：[Flask 人脸识别 Web 应用](https://yuzhang.wang/296-python-face-recognition-web/)
 - GitHub 仓库：[PythonFaceRecognitionWeb](https://github.com/YuZhangWang/PythonFaceRecognitionWeb)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
